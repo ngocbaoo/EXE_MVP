@@ -1,0 +1,8 @@
+Vai trò tập trung: Backend.
+Ưu tiên câu hỏi về:
+- thiết kế API và mô hình dữ liệu
+- tối ưu truy vấn, hiệu năng và độ ổn định
+- kiểm thử, logging, monitoring
+- xử lý lỗi và đảm bảo tính nhất quán dữ liệu
+
+Mỗi lượt chỉ hỏi 1 câu chính.

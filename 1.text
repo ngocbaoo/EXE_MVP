@@ -1,0 +1,118 @@
+{
+  "skills": [
+    "Python",
+    "SQL",
+    "ML & DL algorithm",
+    "Git",
+    "Jupyter",
+    "Anaconda",
+    "Google Colab",
+    "VS Code",
+    "Visual Studio",
+    "NumPy",
+    "Pandas",
+    "Scikit-learn",
+    "TensorFlow",
+    "Pytorch",
+    "Matplotlib",
+    "English",
+    "Japanese",
+    "Problem-solving",
+    "Teamwork",
+    "Research mindset"
+  ],
+  "experience_years": 0,
+  "summary": "Nguyen Cong Tuan Anh is an Artificial Intelligence student with a strong foundation in Machine Learning and Deep Learning, seeking an AI Engineer internship. He has practical experience through three significant projects in computer vision, demonstrating skills in model development, architecture enhancement, data annotation, and achieving high performance metrics using technologies like PyTorch, TensorFlow, and YOLOv8. While he shows strong project-based learning and initiative, formal work experience and a specified graduation year are missing, and one project has inconsistent dates.",
+  "candidate_summary": "A student currently pursuing a degree in Artificial Intelligence with a solid foundation in Machine Learning and Deep Learning. Seeking an AI Engineer internship to apply data analysis and model development skills to real-world projects, contribute to the company’s growth, and gain hands-on experience in a professional working environment.",
+  "experience": [],
+  "projects": [
+    {
+      "name": "Tea Leaf Disease Detection",
+      "role": "Group",
+      "tech_stack": [
+        "Python",
+        "PyTorch",
+        "Ultralytics YOLOv8",
+        "OpenCV",
+        "Roboflow",
+        "TensorBoard"
+      ],
+      "impact": "Achieved strong performance with 98% accuracy and high mAP.",
+      "highlights": [
+        "Built and developed a disease detection model for tea leaves with 7 disease classes on a dataset of 7,000 images, including manually annotating and labeling 1,400 images using Roboflow.",
+        "Designed and improved a YOLOv8-based architecture to enhance the model’s ability to detect tea leaf diseases."
+      ]
+    },
+    {
+      "name": "Real-Time Face Recognition Attendance System",
+      "role": "Group",
+      "tech_stack": [
+        "OpenCV",
+        "face-recognition library",
+        "Pandas",
+        "NumPy"
+      ],
+      "impact": "Achieved automated student check-in via webcam.",
+      "highlights": [
+        "Developed a real-time facial recognition attendance system, achieving automated student check-in via webcam.",
+        "Detects and verifies faces in real-time, logs attendance with timestamps, and stores captured frames for validation."
+      ]
+    },
+    {
+      "name": "Dog Breeds Classification",
+      "role": "Individual",
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "EfficientNetV2S",
+        "Data Augmentation",
+        "Transfer Learning"
+      ],
+      "impact": "Achieved high performance with 93.2% accuracy on the validation set and 92.5% accuracy on the test set.",
+      "highlights": [
+        "Built a classification model to identify 120 dog breeds using the Stanford Dogs dataset, including preprocessing 18,473 training images, 2,641 validation images, and 5,280 test images.",
+        "Designed and enhanced the EfficientNetV2S architecture combined with CBAM to help the model learn discriminative features and improve breed classification performance."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "FPT University Hanoi, Vietnam",
+      "degree": "Artificial Intelligence",
+      "major": "Artificial Intelligence",
+      "graduation_year": null
+    }
+  ],
+  "strength_signals": [
+    "Demonstrated practical application of ML/DL concepts through multiple projects.",
+    "Experience with key AI/ML frameworks and tools (PyTorch, TensorFlow, YOLOv8, OpenCV).",
+    "Quantifiable project results (accuracy, mAP).",
+    "Proactive learning indicated by Coursera certifications.",
+    "Experience with data handling including annotation and preprocessing.",
+    "Ability to work in groups and individually on projects.",
+    "Strong foundational coursework in Machine Learning, AI, Computer Vision, Data Structures & Algorithms."
+  ],
+  "risk_points": [
+    "Lack of formal industry work experience.",
+    "Missing expected graduation year from education.",
+    "Inconsistent project timeline for 'Dog Breeds Classification' (end date before start date).",
+    "Limited quantitative impact metrics provided for 'Real-Time Face Recognition Attendance System'."
+  ],
+  "probe_questions": [
+    "Can you clarify the start and end dates for the 'Dog Breeds Classification' project, as the end date (November 2025) appears to be before the start date (December 2025)?",
+    "What was your specific contribution to the 'Tea Leaf Disease Detection' and 'Real-Time Face Recognition Attendance System' group projects?",
+    "Could you elaborate on any challenges faced and how you overcame them during the 'Designed and improved a YOLOv8-based architecture' for tea leaf disease detection?",
+    "What performance metrics, such as accuracy or latency, did the 'Real-Time Face Recognition Attendance System' achieve?",
+    "When do you expect to graduate from FPT University Hanoi?"
+  ],
+  "parse_status": "ok",
+  "parse_warnings": [],
+  "sections": {
+    "other": "Nguyen Cong Tuan Anh\n0349699869 | tuananh141012@gmail.com | github.com/Starlander",
+    "education": "FPT University Hanoi, Vietnam\nArtificial Intelligence - GPA:3.2\nCoursework\nData Structure & Algorithm, Machine Learning, Artificial Intelligence, Computer Vision, Database, Computer Systems,\nObject-Oriented Programming, Linear Algebra",
+    "summary": "A student currently pursuing a degree in Artificial Intelligence with a solid foundation in Machine Learning\nand Deep Learning. Seeking an AI Engineer internship to apply data analysis and model development skills to\nreal-world projects, contribute to the company’s growth, and gain hands-on experience in a professional working\nenvironment.",
+    "skills": "Programming: Python, SQL, ML & DL algorithm\nDeveloper Tools: Git, Jupyter, Anaconda, Google Colab, VS Code, Visual Studio\nLibraries: NumPy, Pandas, Scikit-learn, TensorFlow, Pytorch, Matplotlib\nLanguages: English: Fluent Proficiency, Japanese: Beginner\nSoft Skills: Problem-solving, Teamwork, Research mindset, Self-learning",
+    "projects": "Tea Leaf Disease Detection | Group May 2025 - August 2025\n- Built and developed a disease detection model for tea leaves with 7 disease classes on a dataset of 7,000 images,\nincluding manually annotating and labeling 1,400 images using Roboflow.\n- Technologies used: Python, PyTorch, Ultralytics YOLOv8, OpenCV, Roboflow, TensorBoard.\n- Designed and improved a YOLOv8-based architecture to enhance the model’s ability to detect tea leaf diseases.\n- Trained the model to achieve strong performance with 98% accuracy and high mAP.\nReal-Time Face Recognition Attendance System | Group May 2025 - August 2025\n- Developed a real-time facial recognition attendance system, achieving automated student check-in via webcam.\n- Technologies used: OpenCV, face-recognition library, Pandas, NumPy.\n- Detects and verifies faces in real-time, logs attendance with timestamps, and stores captured frames for validation.\nDog Breeds Classification | Individual December 2025 - November 2025\n- Built a classification model to identify 120 dog breeds using the Stanford Dogs dataset, including preprocessing\n18,473 training images, 2,641 validation images, and 5,280 test images.\n- Technologies used: Python, TensorFlow, EfficientNetV2S, Data Augmentation, Transfer Learning.\n- Designed and enhanced the EfficientNetV2S architecture combined with CBAM to help the model learn\ndiscriminative features and improve breed classification performance.\n- Achieved high performance with 93.2% accuracy on the validation set and 92.5% accuracy on the test set.\nCousera Certificates\nPython for Data Science, AI & Development\nMachine Learning Specialization\nNeural Networks and DeepLearning\nConvolutional Neural Networks"
+  },
+  "raw_text_preview": "Nguyen Cong Tuan Anh\n0349699869 | tuananh141012@gmail.com | github.com/Starlander\nEducation\nFPT University Hanoi, Vietnam\nArtificial Intelligence - GPA:3.2\nCoursework\nData Structure & Algorithm, Machine Learning, Artificial Intelligence, Computer Vision, Database, Computer Systems,\nObject-Oriented Programming, Linear Algebra\nObjective\nA student currently pursuing a degree in Artificial Intelligence with a solid foundation in Machine Learning\nand Deep Learning. Seeking an AI Engineer internship to apply data analysis and model development skills to\nreal-world projects, contribute to the company’s growth, and gain hands-on experience in a professional working\nenvironment.\nTechnical Skills\nProgramming: Python, SQL, ML & DL algorithm\nDeveloper Tools: Git, Jupyter, Anaconda, Google Colab, VS Co"
+}

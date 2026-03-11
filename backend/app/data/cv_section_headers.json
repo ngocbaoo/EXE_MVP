@@ -1,0 +1,91 @@
+{
+  "personal_information": [
+    "personal information",
+    "contact information",
+    "contact",
+    "thong tin ca nhan",
+    "thong tin lien he",
+    "lien he"
+  ],
+  "summary": [
+    "summary",
+    "professional summary",
+    "objective",
+    "profile",
+    "tom tat",
+    "gioi thieu",
+    "muc tieu nghe nghiep"
+  ],
+  "skills": [
+    "skills",
+    "technical skills",
+    "core skills",
+    "key skills",
+    "competencies",
+    "ky nang",
+    "ky nang chuyen mon",
+    "nang luc"
+  ],
+  "experience": [
+    "experience",
+    "work experience",
+    "professional experience",
+    "employment history",
+    "work history",
+    "kinh nghiem",
+    "kinh nghiem lam viec",
+    "kinh nghiem hoat dong"
+  ],
+  "projects": [
+    "projects",
+    "project experience",
+    "selected projects",
+    "du an",
+    "kinh nghiem du an",
+    "case study"
+  ],
+  "campaigns": [
+    "campaigns",
+    "marketing campaigns",
+    "ad campaigns",
+    "paid media campaigns",
+    "chien dich",
+    "chien dich marketing",
+    "campaign case"
+  ],
+  "recruitment": [
+    "recruitment",
+    "talent acquisition",
+    "hiring",
+    "full cycle recruitment",
+    "recruitment experience",
+    "tuyen dung",
+    "kinh nghiem tuyen dung"
+  ],
+  "education": [
+    "education",
+    "academic background",
+    "hoc van",
+    "qua trinh hoc tap"
+  ],
+  "certifications": [
+    "certifications",
+    "certificates",
+    "chung chi",
+    "chung nhan"
+  ],
+  "activities": [
+    "activities",
+    "extracurricular activities",
+    "club activities",
+    "hoat dong",
+    "hoat dong clb"
+  ],
+  "awards": [
+    "awards",
+    "achievements",
+    "key achievements",
+    "thanh tich",
+    "giai thuong"
+  ]
+}

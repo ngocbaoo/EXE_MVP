@@ -1,0 +1,37 @@
+﻿{
+    "dimensions":  {
+                       "ml_rigor":  {
+                                        "weight":  0.25,
+                                        "description":  "Role-specific capability for this position."
+                                    },
+                       "clarity_structure":  {
+                                                 "weight":  0.12,
+                                                 "description":  "Answer has clear structure and logic."
+                                             },
+                       "relevance":  {
+                                         "weight":  0.08,
+                                         "description":  "Answer is relevant to the asked question."
+                                     },
+                       "evidence_specificity":  {
+                                                    "weight":  0.2,
+                                                    "description":  "Uses concrete examples and measurable evidence."
+                                                },
+                       "problem_solving":  {
+                                               "weight":  0.15,
+                                               "description":  "Shows reasoning quality and tradeoff handling."
+                                           },
+                       "communication_confidence":  {
+                                                        "weight":  0.1,
+                                                        "description":  "Communicates clearly and confidently."
+                                                    },
+                       "professionalism":  {
+                                               "weight":  0.1,
+                                               "description":  "Shows ownership and professional attitude."
+                                           }
+                   },
+    "red_flags":  [
+                      "No concrete evidence",
+                      "Cannot explain key decisions",
+                      "Weak ownership signal"
+                  ]
+}

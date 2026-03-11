@@ -1,0 +1,14 @@
+{
+  "dimensions": {
+    "communication": { "weight": 0.2, "description": "Trình bày insight mạch lạc." },
+    "clarity": { "weight": 0.2, "description": "Giải thích metric rõ nghĩa." },
+    "relevance": { "weight": 0.2, "description": "Trả lời bám sát bài toán data/business." },
+    "problem_solving": { "weight": 0.2, "description": "Có tư duy phân tích và kiểm chứng." },
+    "role_fit": { "weight": 0.2, "description": "Phù hợp vai trò Data entry-level." }
+  },
+  "red_flags": [
+    "Không phân biệt metric output và outcome",
+    "Trả lời thiếu logic về làm sạch dữ liệu",
+    "Không liên kết kết quả với tác động business"
+  ]
+}

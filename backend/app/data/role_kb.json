@@ -1,0 +1,1548 @@
+{
+    "roles":  {
+                  "ai":  {
+                             "levels":  {
+                                            "intern":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  1,
+                                                                                    "depth_threshold":  0.45,
+                                                                                    "target_close_coverage":  0.6,
+                                                                                    "target_end_coverage":  0.65,
+                                                                                    "max_same_focus_streak":  2,
+                                                                                    "min_turns":  4
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "ai_fundamentals",
+                                                                              "name":  "ML Fundamentals",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_MODEL",
+                                                                                                    "HAS_METRIC"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_project",
+                                                                              "name":  "Project Pipeline",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_PROJECT",
+                                                                                                    "HAS_TOOL",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_tools",
+                                                                              "name":  "Framework Tools",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TOOL"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_communication",
+                                                                              "name":  "Communication",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_STAKEHOLDER",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       },
+                                            "fresher":  {
+                                                            "topic_thresholds":  {
+                                                                                     "min_evidence_count":  2,
+                                                                                     "depth_threshold":  0.55,
+                                                                                     "target_close_coverage":  0.7,
+                                                                                     "target_end_coverage":  0.75,
+                                                                                     "max_same_focus_streak":  3,
+                                                                                     "min_turns":  5
+                                                                                 },
+                                                            "agenda":  [
+                                                                           {
+                                                                               "topic_id":  "ai_fundamentals",
+                                                                               "name":  "ML Fundamentals",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_MODEL",
+                                                                                                     "HAS_METRIC"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ai_project",
+                                                                               "name":  "Project Pipeline",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_PROJECT",
+                                                                                                     "HAS_TOOL",
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ai_experiment",
+                                                                               "name":  "Experimentation",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TRADEOFF",
+                                                                                                     "HAS_METRIC"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ai_mlop",
+                                                                               "name":  "MLOps Basics",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TOOL",
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ai_communication",
+                                                                               "name":  "Communication",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_STAKEHOLDER",
+                                                                                                     "HAS_REFLECTION"
+                                                                                                 ]
+                                                                           }
+                                                                       ]
+                                                        },
+                                            "junior":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  2,
+                                                                                    "depth_threshold":  0.65,
+                                                                                    "target_close_coverage":  0.8,
+                                                                                    "target_end_coverage":  0.85,
+                                                                                    "max_same_focus_streak":  3,
+                                                                                    "min_turns":  6
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "ai_project",
+                                                                              "name":  "Project Pipeline",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_PROJECT",
+                                                                                                    "HAS_RESULT",
+                                                                                                    "HAS_METRIC"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_tradeoff",
+                                                                              "name":  "Tradeoff",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TRADEOFF",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_mlop",
+                                                                              "name":  "MLOps",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TOOL",
+                                                                                                    "HAS_TESTING"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_repro",
+                                                                              "name":  "Reproducibility",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TESTING",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ai_communication",
+                                                                              "name":  "Communication",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_STAKEHOLDER",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       }
+                                        }
+                         },
+                  "ba":  {
+                             "levels":  {
+                                            "intern":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  1,
+                                                                                    "depth_threshold":  0.45,
+                                                                                    "target_close_coverage":  0.6,
+                                                                                    "target_end_coverage":  0.65,
+                                                                                    "max_same_focus_streak":  2,
+                                                                                    "min_turns":  4
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "ba_requirement",
+                                                                              "name":  "Requirement Basics",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_REQUIREMENT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_docs",
+                                                                              "name":  "Documentation",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_REQUIREMENT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_stakeholder",
+                                                                              "name":  "Stakeholder",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_STAKEHOLDER"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_problem",
+                                                                              "name":  "Problem Solving",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_RESULT",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       },
+                                            "fresher":  {
+                                                            "topic_thresholds":  {
+                                                                                     "min_evidence_count":  2,
+                                                                                     "depth_threshold":  0.55,
+                                                                                     "target_close_coverage":  0.7,
+                                                                                     "target_end_coverage":  0.75,
+                                                                                     "max_same_focus_streak":  3,
+                                                                                     "min_turns":  5
+                                                                                 },
+                                                            "agenda":  [
+                                                                           {
+                                                                               "topic_id":  "ba_requirement",
+                                                                               "name":  "Requirement Elicitation",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_REQUIREMENT",
+                                                                                                     "HAS_STAKEHOLDER"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ba_docs",
+                                                                               "name":  "UML and AC",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_REQUIREMENT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ba_ambiguity",
+                                                                               "name":  "Ambiguity Handling",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TRADEOFF",
+                                                                                                     "HAS_STAKEHOLDER"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "ba_collaboration",
+                                                                               "name":  "Collaboration",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_STAKEHOLDER",
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           }
+                                                                       ]
+                                                        },
+                                            "junior":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  2,
+                                                                                    "depth_threshold":  0.65,
+                                                                                    "target_close_coverage":  0.8,
+                                                                                    "target_end_coverage":  0.85,
+                                                                                    "max_same_focus_streak":  3,
+                                                                                    "min_turns":  6
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "ba_delivery",
+                                                                              "name":  "End to End Delivery",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_REQUIREMENT",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_traceability",
+                                                                              "name":  "Traceability",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_REQUIREMENT",
+                                                                                                    "HAS_TESTING"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_tradeoff",
+                                                                              "name":  "Conflict Tradeoff",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TRADEOFF",
+                                                                                                    "HAS_STAKEHOLDER"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_quality",
+                                                                              "name":  "Acceptance Quality",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_TESTING"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "ba_communication",
+                                                                              "name":  "Communication",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_STAKEHOLDER",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       }
+                                        }
+                         },
+                  "backend":  {
+                                  "levels":  {
+                                                 "intern":  {
+                                                                "topic_thresholds":  {
+                                                                                         "min_evidence_count":  1,
+                                                                                         "depth_threshold":  0.45,
+                                                                                         "target_close_coverage":  0.6,
+                                                                                         "target_end_coverage":  0.65,
+                                                                                         "max_same_focus_streak":  2,
+                                                                                         "min_turns":  4
+                                                                                     },
+                                                                "agenda":  [
+                                                                               {
+                                                                                   "topic_id":  "be_api",
+                                                                                   "name":  "API Basics",
+                                                                                   "weight":  2,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_API",
+                                                                                                         "HAS_PROJECT"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_db",
+                                                                                   "name":  "Database Basics",
+                                                                                   "weight":  2,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_SQL"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_debug",
+                                                                                   "name":  "Debugging",
+                                                                                   "weight":  1,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_TESTING",
+                                                                                                         "HAS_RESULT"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_collaboration",
+                                                                                   "name":  "Collaboration",
+                                                                                   "weight":  1,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_STAKEHOLDER"
+                                                                                                     ]
+                                                                               }
+                                                                           ]
+                                                            },
+                                                 "fresher":  {
+                                                                 "topic_thresholds":  {
+                                                                                          "min_evidence_count":  2,
+                                                                                          "depth_threshold":  0.55,
+                                                                                          "target_close_coverage":  0.7,
+                                                                                          "target_end_coverage":  0.75,
+                                                                                          "max_same_focus_streak":  3,
+                                                                                          "min_turns":  5
+                                                                                      },
+                                                                 "agenda":  [
+                                                                                {
+                                                                                    "topic_id":  "be_api",
+                                                                                    "name":  "API Design",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_API",
+                                                                                                          "HAS_TOOL"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "be_db",
+                                                                                    "name":  "Database Query",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_SQL",
+                                                                                                          "HAS_RESULT"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "be_performance",
+                                                                                    "name":  "Performance",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_METRIC",
+                                                                                                          "HAS_RESULT"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "be_reliability",
+                                                                                    "name":  "Reliability",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_TESTING",
+                                                                                                          "HAS_TOOL"
+                                                                                                      ]
+                                                                                }
+                                                                            ]
+                                                             },
+                                                 "junior":  {
+                                                                "topic_thresholds":  {
+                                                                                         "min_evidence_count":  2,
+                                                                                         "depth_threshold":  0.65,
+                                                                                         "target_close_coverage":  0.8,
+                                                                                         "target_end_coverage":  0.85,
+                                                                                         "max_same_focus_streak":  3,
+                                                                                         "min_turns":  6
+                                                                                     },
+                                                                "agenda":  [
+                                                                               {
+                                                                                   "topic_id":  "be_api",
+                                                                                   "name":  "API Design",
+                                                                                   "weight":  2,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_API",
+                                                                                                         "HAS_TRADEOFF"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_db",
+                                                                                   "name":  "Data Consistency",
+                                                                                   "weight":  2,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_SQL",
+                                                                                                         "HAS_TESTING"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_scaling",
+                                                                                   "name":  "Scaling",
+                                                                                   "weight":  2,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_TRADEOFF",
+                                                                                                         "HAS_METRIC",
+                                                                                                         "HAS_RESULT"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_reliability",
+                                                                                   "name":  "Monitoring",
+                                                                                   "weight":  1,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_TOOL",
+                                                                                                         "HAS_TESTING"
+                                                                                                     ]
+                                                                               },
+                                                                               {
+                                                                                   "topic_id":  "be_ownership",
+                                                                                   "name":  "Ownership",
+                                                                                   "weight":  1,
+                                                                                   "depth_signals":  [
+                                                                                                         "HAS_STAKEHOLDER",
+                                                                                                         "HAS_RESULT"
+                                                                                                     ]
+                                                                               }
+                                                                           ]
+                                                            }
+                                             }
+                              },
+                  "frontend":  {
+                                   "levels":  {
+                                                  "intern":  {
+                                                                 "topic_thresholds":  {
+                                                                                          "min_evidence_count":  1,
+                                                                                          "depth_threshold":  0.45,
+                                                                                          "target_close_coverage":  0.6,
+                                                                                          "target_end_coverage":  0.65,
+                                                                                          "max_same_focus_streak":  2,
+                                                                                          "min_turns":  4
+                                                                                      },
+                                                                 "agenda":  [
+                                                                                {
+                                                                                    "topic_id":  "fe_ui",
+                                                                                    "name":  "UI Basics",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_PROJECT",
+                                                                                                          "HAS_TOOL"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_framework",
+                                                                                    "name":  "Framework Basics",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_TOOL"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_state",
+                                                                                    "name":  "State Basics",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_STATE",
+                                                                                                          "HAS_API"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_collaboration",
+                                                                                    "name":  "Collaboration",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_STAKEHOLDER"
+                                                                                                      ]
+                                                                                }
+                                                                            ]
+                                                             },
+                                                  "fresher":  {
+                                                                  "topic_thresholds":  {
+                                                                                           "min_evidence_count":  2,
+                                                                                           "depth_threshold":  0.55,
+                                                                                           "target_close_coverage":  0.7,
+                                                                                           "target_end_coverage":  0.75,
+                                                                                           "max_same_focus_streak":  3,
+                                                                                           "min_turns":  5
+                                                                                       },
+                                                                  "agenda":  [
+                                                                                 {
+                                                                                     "topic_id":  "fe_framework",
+                                                                                     "name":  "Framework Depth",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_TOOL",
+                                                                                                           "HAS_PROJECT"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "fe_state",
+                                                                                     "name":  "State and API",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_STATE",
+                                                                                                           "HAS_API",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "fe_performance",
+                                                                                     "name":  "Performance",
+                                                                                     "weight":  1,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_METRIC",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "fe_quality",
+                                                                                     "name":  "Quality",
+                                                                                     "weight":  1,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_TESTING"
+                                                                                                       ]
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                  "junior":  {
+                                                                 "topic_thresholds":  {
+                                                                                          "min_evidence_count":  2,
+                                                                                          "depth_threshold":  0.65,
+                                                                                          "target_close_coverage":  0.8,
+                                                                                          "target_end_coverage":  0.85,
+                                                                                          "max_same_focus_streak":  3,
+                                                                                          "min_turns":  6
+                                                                                      },
+                                                                 "agenda":  [
+                                                                                {
+                                                                                    "topic_id":  "fe_architecture",
+                                                                                    "name":  "Architecture",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_TRADEOFF",
+                                                                                                          "HAS_STATE"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_performance",
+                                                                                    "name":  "Performance",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_METRIC",
+                                                                                                          "HAS_RESULT"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_quality",
+                                                                                    "name":  "Testing",
+                                                                                    "weight":  2,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_TESTING",
+                                                                                                          "HAS_RESULT"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_ux",
+                                                                                    "name":  "UX Reasoning",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_TRADEOFF"
+                                                                                                      ]
+                                                                                },
+                                                                                {
+                                                                                    "topic_id":  "fe_collaboration",
+                                                                                    "name":  "Collaboration",
+                                                                                    "weight":  1,
+                                                                                    "depth_signals":  [
+                                                                                                          "HAS_STAKEHOLDER",
+                                                                                                          "HAS_REFLECTION"
+                                                                                                      ]
+                                                                                }
+                                                                            ]
+                                                             }
+                                              }
+                               },
+                  "data":  {
+                               "levels":  {
+                                              "intern":  {
+                                                             "topic_thresholds":  {
+                                                                                      "min_evidence_count":  1,
+                                                                                      "depth_threshold":  0.45,
+                                                                                      "target_close_coverage":  0.6,
+                                                                                      "target_end_coverage":  0.65,
+                                                                                      "max_same_focus_streak":  2,
+                                                                                      "min_turns":  4
+                                                                                  },
+                                                             "agenda":  [
+                                                                            {
+                                                                                "topic_id":  "da_sql",
+                                                                                "name":  "SQL Basics",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_SQL"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_dashboard",
+                                                                                "name":  "Dashboard",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_TOOL",
+                                                                                                      "HAS_PROJECT"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_metrics",
+                                                                                "name":  "Metrics",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_METRIC"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_story",
+                                                                                "name":  "Storytelling",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_STAKEHOLDER",
+                                                                                                      "HAS_RESULT"
+                                                                                                  ]
+                                                                            }
+                                                                        ]
+                                                         },
+                                              "fresher":  {
+                                                              "topic_thresholds":  {
+                                                                                       "min_evidence_count":  2,
+                                                                                       "depth_threshold":  0.55,
+                                                                                       "target_close_coverage":  0.7,
+                                                                                       "target_end_coverage":  0.75,
+                                                                                       "max_same_focus_streak":  3,
+                                                                                       "min_turns":  5
+                                                                                   },
+                                                              "agenda":  [
+                                                                             {
+                                                                                 "topic_id":  "da_sql",
+                                                                                 "name":  "SQL and Wrangling",
+                                                                                 "weight":  2,
+                                                                                 "depth_signals":  [
+                                                                                                       "HAS_SQL",
+                                                                                                       "HAS_RESULT"
+                                                                                                   ]
+                                                                             },
+                                                                             {
+                                                                                 "topic_id":  "da_dashboard",
+                                                                                 "name":  "BI Dashboard",
+                                                                                 "weight":  2,
+                                                                                 "depth_signals":  [
+                                                                                                       "HAS_TOOL",
+                                                                                                       "HAS_PROJECT"
+                                                                                                   ]
+                                                                             },
+                                                                             {
+                                                                                 "topic_id":  "da_metrics",
+                                                                                 "name":  "Business Metrics",
+                                                                                 "weight":  2,
+                                                                                 "depth_signals":  [
+                                                                                                       "HAS_METRIC",
+                                                                                                       "HAS_RESULT"
+                                                                                                   ]
+                                                                             },
+                                                                             {
+                                                                                 "topic_id":  "da_stakeholder",
+                                                                                 "name":  "Stakeholder",
+                                                                                 "weight":  1,
+                                                                                 "depth_signals":  [
+                                                                                                       "HAS_STAKEHOLDER"
+                                                                                                   ]
+                                                                             }
+                                                                         ]
+                                                          },
+                                              "junior":  {
+                                                             "topic_thresholds":  {
+                                                                                      "min_evidence_count":  2,
+                                                                                      "depth_threshold":  0.65,
+                                                                                      "target_close_coverage":  0.8,
+                                                                                      "target_end_coverage":  0.85,
+                                                                                      "max_same_focus_streak":  3,
+                                                                                      "min_turns":  6
+                                                                                  },
+                                                             "agenda":  [
+                                                                            {
+                                                                                "topic_id":  "da_modeling",
+                                                                                "name":  "Data Modeling",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_SQL",
+                                                                                                      "HAS_TESTING"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_pipeline",
+                                                                                "name":  "Reporting Pipeline",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_TOOL",
+                                                                                                      "HAS_RESULT"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_metrics",
+                                                                                "name":  "Metric Tradeoff",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_METRIC",
+                                                                                                      "HAS_TRADEOFF"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_stakeholder",
+                                                                                "name":  "Stakeholder",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_STAKEHOLDER"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "da_optimization",
+                                                                                "name":  "Optimization",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_RESULT",
+                                                                                                      "HAS_TRADEOFF"
+                                                                                                  ]
+                                                                            }
+                                                                        ]
+                                                         }
+                                          }
+                           },
+                  "swe":  {
+                              "levels":  {
+                                             "intern":  {
+                                                            "topic_thresholds":  {
+                                                                                     "min_evidence_count":  1,
+                                                                                     "depth_threshold":  0.45,
+                                                                                     "target_close_coverage":  0.6,
+                                                                                     "target_end_coverage":  0.65,
+                                                                                     "max_same_focus_streak":  2,
+                                                                                     "min_turns":  4
+                                                                                 },
+                                                            "agenda":  [
+                                                                           {
+                                                                               "topic_id":  "swe_problem",
+                                                                               "name":  "Problem Solving",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_oop",
+                                                                               "name":  "OOP Basics",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_PROJECT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_quality",
+                                                                               "name":  "Git Testing",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TESTING"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_collaboration",
+                                                                               "name":  "Collaboration",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_STAKEHOLDER"
+                                                                                                 ]
+                                                                           }
+                                                                       ]
+                                                        },
+                                             "fresher":  {
+                                                             "topic_thresholds":  {
+                                                                                      "min_evidence_count":  2,
+                                                                                      "depth_threshold":  0.55,
+                                                                                      "target_close_coverage":  0.7,
+                                                                                      "target_end_coverage":  0.75,
+                                                                                      "max_same_focus_streak":  3,
+                                                                                      "min_turns":  5
+                                                                                  },
+                                                             "agenda":  [
+                                                                            {
+                                                                                "topic_id":  "swe_problem",
+                                                                                "name":  "Problem Solving",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_RESULT",
+                                                                                                      "HAS_TRADEOFF"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "swe_design",
+                                                                                "name":  "Design Principles",
+                                                                                "weight":  2,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_TRADEOFF"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "swe_delivery",
+                                                                                "name":  "Delivery",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_TESTING",
+                                                                                                      "HAS_TOOL"
+                                                                                                  ]
+                                                                            },
+                                                                            {
+                                                                                "topic_id":  "swe_system",
+                                                                                "name":  "System Thinking",
+                                                                                "weight":  1,
+                                                                                "depth_signals":  [
+                                                                                                      "HAS_TRADEOFF",
+                                                                                                      "HAS_RESULT"
+                                                                                                  ]
+                                                                            }
+                                                                        ]
+                                                         },
+                                             "junior":  {
+                                                            "topic_thresholds":  {
+                                                                                     "min_evidence_count":  2,
+                                                                                     "depth_threshold":  0.65,
+                                                                                     "target_close_coverage":  0.8,
+                                                                                     "target_end_coverage":  0.85,
+                                                                                     "max_same_focus_streak":  3,
+                                                                                     "min_turns":  6
+                                                                                 },
+                                                            "agenda":  [
+                                                                           {
+                                                                               "topic_id":  "swe_problem",
+                                                                               "name":  "Problem Solving",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TRADEOFF",
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_quality",
+                                                                               "name":  "Design and Quality",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TESTING",
+                                                                                                     "HAS_RESULT"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_delivery",
+                                                                               "name":  "Delivery",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TOOL",
+                                                                                                     "HAS_STAKEHOLDER"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_system",
+                                                                               "name":  "System Thinking",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_TRADEOFF"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "swe_collaboration",
+                                                                               "name":  "Collaboration",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_STAKEHOLDER",
+                                                                                                     "HAS_REFLECTION"
+                                                                                                 ]
+                                                                           }
+                                                                       ]
+                                                        }
+                                         }
+                          },
+                  "hr":  {
+                             "levels":  {
+                                            "intern":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  1,
+                                                                                    "depth_threshold":  0.45,
+                                                                                    "target_close_coverage":  0.6,
+                                                                                    "target_end_coverage":  0.65,
+                                                                                    "max_same_focus_streak":  2,
+                                                                                    "min_turns":  4
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "hr_sourcing",
+                                                                              "name":  "Sourcing and Screening Basics",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_SOURCING",
+                                                                                                    "HAS_SCREENING"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_candidate",
+                                                                              "name":  "Experience and Situational Handling",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_HR_EXPERIENCE",
+                                                                                                    "HAS_CANDIDATE_EXPERIENCE",
+                                                                                                    "HAS_CONFLICT_RESOLUTION"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_event",
+                                                                              "name":  "Event Organization and Employer Branding",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_EVENT_ORGANIZATION",
+                                                                                                    "HAS_STAKEHOLDER",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_process",
+                                                                              "name":  "Process Discipline",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_RESULT",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       },
+                                            "fresher":  {
+                                                            "topic_thresholds":  {
+                                                                                     "min_evidence_count":  2,
+                                                                                     "depth_threshold":  0.55,
+                                                                                     "target_close_coverage":  0.7,
+                                                                                     "target_end_coverage":  0.75,
+                                                                                     "max_same_focus_streak":  3,
+                                                                                     "min_turns":  5
+                                                                                 },
+                                                            "agenda":  [
+                                                                           {
+                                                                               "topic_id":  "hr_full_cycle",
+                                                                               "name":  "Recruitment Experience Deep Dive",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_HR_EXPERIENCE",
+                                                                                                     "HAS_FULL_CYCLE",
+                                                                                                     "HAS_SOURCING"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "hr_interview",
+                                                                               "name":  "Interviewing and Candidate Experience",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_SCREENING",
+                                                                                                     "HAS_CANDIDATE_EXPERIENCE",
+                                                                                                     "HAS_STAKEHOLDER"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "hr_stakeholder",
+                                                                               "name":  "Conflict Resolution and Stakeholder Handling",
+                                                                               "weight":  2,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_CONFLICT_RESOLUTION",
+                                                                                                     "HAS_STAKEHOLDER",
+                                                                                                     "HAS_TRADEOFF"
+                                                                                                 ]
+                                                                           },
+                                                                           {
+                                                                               "topic_id":  "hr_ops",
+                                                                               "name":  "HR Ops and Data Hygiene",
+                                                                               "weight":  1,
+                                                                               "depth_signals":  [
+                                                                                                     "HAS_RESULT",
+                                                                                                     "HAS_REFLECTION"
+                                                                                                 ]
+                                                                           }
+                                                                       ]
+                                                        },
+                                            "junior":  {
+                                                           "topic_thresholds":  {
+                                                                                    "min_evidence_count":  2,
+                                                                                    "depth_threshold":  0.65,
+                                                                                    "target_close_coverage":  0.8,
+                                                                                    "target_end_coverage":  0.85,
+                                                                                    "max_same_focus_streak":  3,
+                                                                                    "min_turns":  6
+                                                                                },
+                                                           "agenda":  [
+                                                                          {
+                                                                              "topic_id":  "hr_full_cycle",
+                                                                              "name":  "Full-cycle Ownership and SLA",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_FULL_CYCLE",
+                                                                                                    "HAS_HR_EXPERIENCE",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_metrics",
+                                                                              "name":  "Hiring Pipeline Metrics",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_HIRING_PIPELINE_METRICS",
+                                                                                                    "HAS_METRIC",
+                                                                                                    "HAS_RESULT"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_stakeholder",
+                                                                              "name":  "Conflict Resolution and Pushback",
+                                                                              "weight":  2,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_CONFLICT_RESOLUTION",
+                                                                                                    "HAS_TRADEOFF",
+                                                                                                    "HAS_STAKEHOLDER"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_improvement",
+                                                                              "name":  "Process Improvement",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_RESULT",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          },
+                                                                          {
+                                                                              "topic_id":  "hr_professionalism",
+                                                                              "name":  "Professionalism and Coaching",
+                                                                              "weight":  1,
+                                                                              "depth_signals":  [
+                                                                                                    "HAS_CANDIDATE_EXPERIENCE",
+                                                                                                    "HAS_REFLECTION"
+                                                                                                ]
+                                                                          }
+                                                                      ]
+                                                       }
+                                        },
+                             "evidence_unit":  "experience"
+                         },
+                  "marketing":  {
+                                    "levels":  {
+                                                   "intern":  {
+                                                                  "topic_thresholds":  {
+                                                                                           "min_evidence_count":  1,
+                                                                                           "depth_threshold":  0.45,
+                                                                                           "target_close_coverage":  0.6,
+                                                                                           "target_end_coverage":  0.65,
+                                                                                           "max_same_focus_streak":  2,
+                                                                                           "min_turns":  4
+                                                                                       },
+                                                                  "agenda":  [
+                                                                                 {
+                                                                                     "topic_id":  "mkt_basics",
+                                                                                     "name":  "Marketing Experience and Funnel Basics",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_MARKETING_EXPERIENCE",
+                                                                                                           "HAS_CAMPAIGN",
+                                                                                                           "HAS_METRIC"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_campaign",
+                                                                                     "name":  "Campaign Setup",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_CAMPAIGN",
+                                                                                                           "HAS_CHANNEL_MIX",
+                                                                                                           "HAS_TOOL"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_report",
+                                                                                     "name":  "Campaign KPI Reading",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_CAMPAIGN_KPIS",
+                                                                                                           "HAS_METRIC",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_communication",
+                                                                                     "name":  "Communication",
+                                                                                     "weight":  1,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_STAKEHOLDER",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 }
+                                                                             ]
+                                                              },
+                                                   "fresher":  {
+                                                                   "topic_thresholds":  {
+                                                                                            "min_evidence_count":  2,
+                                                                                            "depth_threshold":  0.55,
+                                                                                            "target_close_coverage":  0.7,
+                                                                                            "target_end_coverage":  0.75,
+                                                                                            "max_same_focus_streak":  3,
+                                                                                            "min_turns":  5
+                                                                                        },
+                                                                   "agenda":  [
+                                                                                  {
+                                                                                      "topic_id":  "mkt_campaign",
+                                                                                      "name":  "Campaign Case Deep Dive",
+                                                                                      "weight":  2,
+                                                                                      "depth_signals":  [
+                                                                                                            "HAS_MARKETING_EXPERIENCE",
+                                                                                                            "HAS_CAMPAIGN",
+                                                                                                            "HAS_RESULT"
+                                                                                                        ]
+                                                                                  },
+                                                                                  {
+                                                                                      "topic_id":  "mkt_performance",
+                                                                                      "name":  "Performance Ads Execution",
+                                                                                      "weight":  2,
+                                                                                      "depth_signals":  [
+                                                                                                            "HAS_TOOL",
+                                                                                                            "HAS_CHANNEL_MIX",
+                                                                                                            "HAS_CAMPAIGN_KPIS"
+                                                                                                        ]
+                                                                                  },
+                                                                                  {
+                                                                                      "topic_id":  "mkt_kpi",
+                                                                                      "name":  "KPI Reasoning",
+                                                                                      "weight":  2,
+                                                                                      "depth_signals":  [
+                                                                                                            "HAS_CAMPAIGN_KPIS",
+                                                                                                            "HAS_METRIC",
+                                                                                                            "HAS_RESULT"
+                                                                                                        ]
+                                                                                  },
+                                                                                  {
+                                                                                      "topic_id":  "mkt_optimization",
+                                                                                      "name":  "Experimentation and Optimization",
+                                                                                      "weight":  2,
+                                                                                      "depth_signals":  [
+                                                                                                            "HAS_EXPERIMENTATION",
+                                                                                                            "HAS_TRADEOFF",
+                                                                                                            "HAS_RESULT"
+                                                                                                        ]
+                                                                                  }
+                                                                              ]
+                                                               },
+                                                   "junior":  {
+                                                                  "topic_thresholds":  {
+                                                                                           "min_evidence_count":  2,
+                                                                                           "depth_threshold":  0.65,
+                                                                                           "target_close_coverage":  0.8,
+                                                                                           "target_end_coverage":  0.85,
+                                                                                           "max_same_focus_streak":  3,
+                                                                                           "min_turns":  6
+                                                                                       },
+                                                                  "agenda":  [
+                                                                                 {
+                                                                                     "topic_id":  "mkt_multichannel",
+                                                                                     "name":  "Multi-channel Strategy",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_CHANNEL_MIX",
+                                                                                                           "HAS_CAMPAIGN",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_budget",
+                                                                                     "name":  "Budget Allocation Trade-off",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_BUDGET_ALLOCATION",
+                                                                                                           "HAS_TRADEOFF",
+                                                                                                           "HAS_CAMPAIGN_KPIS"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_experiment",
+                                                                                     "name":  "Experiment Design",
+                                                                                     "weight":  2,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_EXPERIMENTATION",
+                                                                                                           "HAS_RESULT",
+                                                                                                           "HAS_METRIC"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_kpi",
+                                                                                     "name":  "KPI Storytelling",
+                                                                                     "weight":  1,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_CAMPAIGN_KPIS",
+                                                                                                           "HAS_METRIC",
+                                                                                                           "HAS_STAKEHOLDER"
+                                                                                                       ]
+                                                                                 },
+                                                                                 {
+                                                                                     "topic_id":  "mkt_stakeholder",
+                                                                                     "name":  "Stakeholder Alignment",
+                                                                                     "weight":  1,
+                                                                                     "depth_signals":  [
+                                                                                                           "HAS_STAKEHOLDER",
+                                                                                                           "HAS_TRADEOFF",
+                                                                                                           "HAS_RESULT"
+                                                                                                       ]
+                                                                                 }
+                                                                             ]
+                                                              }
+                                               },
+                                    "evidence_unit":  "campaign_case"
+                                }
+              },
+    "depth_signal_definitions":  {
+                                     "HAS_PROJECT":  {
+                                                         "weight":  0.2,
+                                                         "patterns":  [
+                                                                          "du an",
+                                                                          "project"
+                                                                      ]
+                                                     },
+                                     "HAS_METRIC":  {
+                                                        "weight":  0.2,
+                                                        "patterns":  [
+                                                                         "%",
+                                                                         "kpi",
+                                                                         "roas",
+                                                                         "ctr",
+                                                                         "cac",
+                                                                         "latency",
+                                                                         "tang",
+                                                                         "giam"
+                                                                     ]
+                                                    },
+                                     "HAS_TOOL":  {
+                                                      "weight":  0.2,
+                                                      "patterns":  [
+                                                                       "sql",
+                                                                       "power bi",
+                                                                       "react",
+                                                                       "docker",
+                                                                       "python",
+                                                                       "fastapi",
+                                                                       "tensorflow",
+                                                                       "pytorch"
+                                                                   ]
+                                                  },
+                                     "HAS_TRADEOFF":  {
+                                                          "weight":  0.2,
+                                                          "patterns":  [
+                                                                           "trade-off",
+                                                                           "trade off",
+                                                                           "danh doi",
+                                                                           "uu tien"
+                                                                       ]
+                                                      },
+                                     "HAS_REFLECTION":  {
+                                                            "weight":  0.2,
+                                                            "patterns":  [
+                                                                             "learned",
+                                                                             "bai hoc",
+                                                                             "next time",
+                                                                             "lan sau"
+                                                                         ]
+                                                        },
+                                     "HAS_RESULT":  {
+                                                        "weight":  0.2,
+                                                        "patterns":  [
+                                                                         "improved",
+                                                                         "ket qua",
+                                                                         "toi uu",
+                                                                         "optimize"
+                                                                     ]
+                                                    },
+                                     "HAS_REQUIREMENT":  {
+                                                             "weight":  0.2,
+                                                             "patterns":  [
+                                                                              "requirement",
+                                                                              "yeu cau",
+                                                                              "brd",
+                                                                              "srs",
+                                                                              "user story"
+                                                                          ]
+                                                         },
+                                     "HAS_API":  {
+                                                     "weight":  0.2,
+                                                     "patterns":  [
+                                                                      "api",
+                                                                      "rest",
+                                                                      "endpoint",
+                                                                      "auth"
+                                                                  ]
+                                                 },
+                                     "HAS_SQL":  {
+                                                     "weight":  0.2,
+                                                     "patterns":  [
+                                                                      "sql",
+                                                                      "join",
+                                                                      "window function",
+                                                                      "query"
+                                                                  ]
+                                                 },
+                                     "HAS_STATE":  {
+                                                       "weight":  0.2,
+                                                       "patterns":  [
+                                                                        "state",
+                                                                        "redux",
+                                                                        "zustand"
+                                                                    ]
+                                                   },
+                                     "HAS_STAKEHOLDER":  {
+                                                             "weight":  0.2,
+                                                             "patterns":  [
+                                                                              "stakeholder",
+                                                                              "pm",
+                                                                              "client",
+                                                                              "business",
+                                                                              "hiring manager"
+                                                                          ]
+                                                         },
+                                     "HAS_CAMPAIGN":  {
+                                                          "weight":  0.2,
+                                                          "patterns":  [
+                                                                           "campaign",
+                                                                           "chien dich",
+                                                                           "ads"
+                                                                       ]
+                                                      },
+                                     "HAS_SOURCING":  {
+                                                          "weight":  0.2,
+                                                          "patterns":  [
+                                                                           "sourcing",
+                                                                           "linkedin",
+                                                                           "headhunt"
+                                                                       ]
+                                                      },
+                                     "HAS_MODEL":  {
+                                                       "weight":  0.2,
+                                                       "patterns":  [
+                                                                        "model",
+                                                                        "mo hinh",
+                                                                        "train",
+                                                                        "validation"
+                                                                    ]
+                                                   },
+                                     "HAS_TESTING":  {
+                                                         "weight":  0.2,
+                                                         "patterns":  [
+                                                                          "test",
+                                                                          "unit test",
+                                                                          "integration test",
+                                                                          "uat"
+                                                                      ]
+                                                     },
+                                     "HAS_BUDGET_ALLOCATION":  {
+                                                                   "weight":  0.2,
+                                                                   "patterns":  [
+                                                                                    "budget",
+                                                                                    "phan bo ngan sach",
+                                                                                    "bid strategy",
+                                                                                    "allocate spend",
+                                                                                    "pacing"
+                                                                                ]
+                                                               },
+                                     "HAS_SCREENING":  {
+                                                           "weight":  0.2,
+                                                           "patterns":  [
+                                                                            "screening",
+                                                                            "phone screen",
+                                                                            "sang loc cv",
+                                                                            "initial interview"
+                                                                        ]
+                                                       },
+                                     "HAS_CAMPAIGN_KPIS":  {
+                                                               "weight":  0.2,
+                                                               "patterns":  [
+                                                                                "roas",
+                                                                                "ctr",
+                                                                                "cpc",
+                                                                                "cpa",
+                                                                                "cpm",
+                                                                                "conversion rate",
+                                                                                "cac"
+                                                                            ]
+                                                           },
+                                     "HAS_CHANNEL_MIX":  {
+                                                             "weight":  0.2,
+                                                             "patterns":  [
+                                                                              "facebook ads",
+                                                                              "google ads",
+                                                                              "tiktok ads",
+                                                                              "zalo ads",
+                                                                              "multi channel",
+                                                                              "omni channel"
+                                                                          ]
+                                                         },
+                                     "HAS_HR_EXPERIENCE":  {
+                                                               "weight":  0.2,
+                                                               "patterns":  [
+                                                                                "talent acquisition",
+                                                                                "tuyen dung",
+                                                                                "recruitment",
+                                                                                "recruiter",
+                                                                                "screening cv",
+                                                                                "sourcing"
+                                                                            ]
+                                                           },
+                                     "HAS_HIRING_PIPELINE_METRICS":  {
+                                                                         "weight":  0.2,
+                                                                         "patterns":  [
+                                                                                          "time to hire",
+                                                                                          "time-to-hire",
+                                                                                          "offer acceptance",
+                                                                                          "drop-off",
+                                                                                          "pipeline"
+                                                                                      ]
+                                                                     },
+                                     "HAS_MARKETING_EXPERIENCE":  {
+                                                                      "weight":  0.2,
+                                                                      "patterns":  [
+                                                                                       "digital marketing",
+                                                                                       "performance marketing",
+                                                                                       "brand campaign",
+                                                                                       "marketing intern",
+                                                                                       "marketing executive"
+                                                                                   ]
+                                                                  },
+                                     "HAS_EVENT_ORGANIZATION":  {
+                                                                    "weight":  0.2,
+                                                                    "patterns":  [
+                                                                                     "to chuc su kien",
+                                                                                     "career fair",
+                                                                                     "workshop",
+                                                                                     "campus hiring",
+                                                                                     "event"
+                                                                                 ]
+                                                                },
+                                     "HAS_FULL_CYCLE":  {
+                                                            "weight":  0.2,
+                                                            "patterns":  [
+                                                                             "full cycle",
+                                                                             "end to end recruitment",
+                                                                             "tu tao jd",
+                                                                             "offer"
+                                                                         ]
+                                                        },
+                                     "HAS_CANDIDATE_EXPERIENCE":  {
+                                                                      "weight":  0.2,
+                                                                      "patterns":  [
+                                                                                       "candidate experience",
+                                                                                       "ung vien",
+                                                                                       "feedback time",
+                                                                                       "candidate journey"
+                                                                                   ]
+                                                                  },
+                                     "HAS_CONFLICT_RESOLUTION":  {
+                                                                     "weight":  0.2,
+                                                                     "patterns":  [
+                                                                                      "xu ly xung dot",
+                                                                                      "conflict",
+                                                                                      "bat dong",
+                                                                                      "pushback",
+                                                                                      "thuyet phuc"
+                                                                                  ]
+                                                                 },
+                                     "HAS_EXPERIMENTATION":  {
+                                                                 "weight":  0.2,
+                                                                 "patterns":  [
+                                                                                  "a/b test",
+                                                                                  "ab test",
+                                                                                  "experiment",
+                                                                                  "thu nghiem",
+                                                                                  "hypothesis"
+                                                                              ]
+                                                             },
+                                     "HAS_EXPERIENCE":  {
+                                                            "weight":  0.2,
+                                                            "patterns":  [
+                                                                             "kinh nghiem",
+                                                                             "experience",
+                                                                             "internship",
+                                                                             "thuc tap",
+                                                                             "clb",
+                                                                             "club"
+                                                                         ]
+                                                        }
+                                 }
+}

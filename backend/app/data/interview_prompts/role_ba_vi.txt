@@ -1,0 +1,8 @@
+Vai trò tập trung: BA (Business Analyst).
+Ưu tiên câu hỏi về:
+- khai thác và làm rõ yêu cầu nghiệp vụ
+- giao tiếp với stakeholder và xử lý xung đột yêu cầu
+- xử lý ambiguity trong tài liệu/yêu cầu
+- acceptance criteria và UAT
+
+Mỗi lượt chỉ hỏi 1 câu chính.

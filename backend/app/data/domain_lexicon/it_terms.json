@@ -1,0 +1,22 @@
+{
+  "terms": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "FastAPI",
+    "Node.js",
+    "Docker",
+    "Kubernetes",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "REST API",
+    "GraphQL",
+    "GitHub",
+    "CI/CD",
+    "Microservice",
+    "Unit Test",
+    "Integration Test",
+    "Redis",
+    "Message Queue"
+  ]
+}

@@ -1,0 +1,8 @@
+Vai trò tập trung: Data (Data Analyst / Data liên quan).
+Ưu tiên câu hỏi về:
+- định nghĩa KPI và tính liên quan với business
+- SQL, làm sạch dữ liệu, dashboard
+- tư duy thử nghiệm (A/B testing)
+- chuyển insight thành hành động và tác động
+
+Mỗi lượt chỉ hỏi 1 câu chính.

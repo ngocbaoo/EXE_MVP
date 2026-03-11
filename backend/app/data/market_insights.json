@@ -1,0 +1,44 @@
+{
+  "market_trends": {
+    "ai": [
+      "Doanh nghiệp ưu tiên ứng viên có kinh nghiệm triển khai AI thực tế, không chỉ mô hình học thuật.",
+      "Năng lực MLOps và giám sát mô hình sau triển khai ngày càng quan trọng.",
+      "Ứng viên intern/fresher cần chứng minh tư duy giải quyết bài toán bằng dữ liệu và mô hình phù hợp."
+    ],
+    "data": [
+      "Nhu cầu Data Analyst tăng ở các mảng vận hành, thương mại điện tử và tài chính.",
+      "Kỹ năng SQL, trực quan hóa dữ liệu và diễn giải insight cho business là trọng tâm.",
+      "Nhà tuyển dụng đánh giá cao khả năng chuyển insight thành hành động cụ thể."
+    ],
+    "frontend": [
+      "Frontend hiện chú trọng hiệu năng, trải nghiệm người dùng và khả năng phối hợp với backend.",
+      "React/Next.js và TypeScript gần như là yêu cầu phổ biến ở vị trí junior.",
+      "Ứng viên mới cần thể hiện tư duy component, tối ưu rendering và xử lý trạng thái rõ ràng."
+    ],
+    "backend": [
+      "Backend tuyển nhiều ở các hệ thống API, tích hợp dữ liệu và microservice.",
+      "Khả năng thiết kế database, kiểm thử và tối ưu hiệu năng là điểm cộng lớn.",
+      "Ứng viên junior được kỳ vọng nắm chắc nền tảng API, logging và debugging."
+    ],
+    "swe": [
+      "Vai trò SWE cần cân bằng giữa nền tảng thuật toán và tư duy xây dựng sản phẩm.",
+      "Kỹ năng cộng tác team, review code và ownership công việc ngày càng quan trọng.",
+      "Ứng viên mới nên có minh chứng dự án thật hoặc sản phẩm tự triển khai."
+    ],
+    "ba": [
+      "BA được kỳ vọng làm cầu nối rõ ràng giữa stakeholder và team kỹ thuật.",
+      "Kỹ năng làm rõ yêu cầu mơ hồ và kiểm soát scope là tiêu chí đánh giá chính.",
+      "Ứng viên fresher/junior cần thể hiện tư duy cấu trúc yêu cầu và viết user story tốt."
+    ],
+    "marketing": [
+      "Marketing tuyển mạnh ở nhóm performance và growth với yêu cầu đo lường rõ KPI.",
+      "Doanh nghiệp ưu tiên ứng viên biết chạy thử nghiệm và tối ưu theo dữ liệu.",
+      "Ứng viên junior cần chứng minh khả năng lập kế hoạch chiến dịch và đọc chỉ số hiệu quả."
+    ],
+    "hr": [
+      "HR tuyển dụng chú trọng khả năng sourcing, screening và phối hợp với hiring manager.",
+      "Trải nghiệm ứng viên và tốc độ tuyển dụng là chỉ số được theo dõi sát.",
+      "Ứng viên mới cần thể hiện kỹ năng giao tiếp, tổ chức quy trình và xử lý tình huống linh hoạt."
+    ]
+  }
+}

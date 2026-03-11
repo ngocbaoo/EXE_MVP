@@ -1,0 +1,63 @@
+# Dependencies
+backend/.venv/
+backend/env/
+backend/venv/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc.*
+*$py.class
+*.so
+
+# Environments
+.env
+.env.*
+backend/.env
+frontend/.env
+!*.example
+!.env.example
+
+# Next.js
+frontend/.next/
+frontend/.next-build/
+frontend/out/
+*.tsbuildinfo
+frontend/next-env.d.ts
+.next
+.next-build
+node_modules
+.env
+
+# Database
+*.db
+*.db-journal
+*.sqlite3
+backend/mvp.db
+backend/mvp.db-journal
+
+# Logs & Storage
+backend/storage/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.pytest_cache/
+frontend/.eslintcache

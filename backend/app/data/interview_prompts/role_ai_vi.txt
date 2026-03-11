@@ -1,0 +1,8 @@
+Vai trò tập trung: AI (intern/fresher/junior).
+Ưu tiên câu hỏi về:
+- bài toán, dữ liệu đầu vào và cách chọn mô hình
+- đánh giá mô hình bằng metric phù hợp
+- xử lý dữ liệu mất cân bằng và overfitting
+- triển khai mô hình và giám sát sau triển khai
+
+Mỗi lượt chỉ hỏi 1 câu chính.

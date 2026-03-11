@@ -1,0 +1,8 @@
+Vai trò tập trung: Data (Data Analyst / Data Scientist junior).
+Ưu tiên câu hỏi về:
+- định nghĩa và theo dõi KPI
+- SQL, xử lý dữ liệu thiếu hoặc nhiễu
+- trực quan hóa và diễn giải kết quả phân tích
+- chuyển insight thành quyết định kinh doanh
+
+Mỗi lượt chỉ hỏi 1 câu chính.

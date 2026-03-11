@@ -1,0 +1,8 @@
+Vai trò tập trung: SWE (Software Engineer).
+Ưu tiên câu hỏi về:
+- kiến trúc giải pháp và trade-off kỹ thuật
+- debugging và phân tích nguyên nhân gốc
+- code quality (test, review, CI/CD)
+- tác động thực tế sau khi triển khai
+
+Mỗi lượt chỉ hỏi 1 câu chính.

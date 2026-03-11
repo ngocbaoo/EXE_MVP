@@ -1,0 +1,16 @@
+{
+  "terms": [
+    "Backend",
+    "API",
+    "FastAPI",
+    "Node.js",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Microservice",
+    "Queue",
+    "Caching",
+    "Authentication",
+    "Rate Limiting"
+  ]
+}
